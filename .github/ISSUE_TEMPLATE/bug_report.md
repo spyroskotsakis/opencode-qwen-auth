@@ -28,15 +28,19 @@ labels: bug
 
 ## Diagnostics
 
-Run the following command and paste the output:
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/bad-noodles/opencode-qwen-auth/main/diagnose.sh | sh
-```
+<!-- REQUIRED: run ./diagnose.sh (or `node ~/.local/share/qwen-oauth-proxy/proxy.mjs diagnose`)
+     and paste the FULL output here. -->
 
 ```
-(paste output here)
+(paste here)
 ```
+
+## Environment
+
+- OS:
+- OpenCode version (`opencode --version`):
+- Node version (`node --version`):
+- Qwen plan (free / plus / pro):
 
 ## Additional context
 
