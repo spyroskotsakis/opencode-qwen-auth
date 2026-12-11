@@ -2,7 +2,7 @@
 
 Use your **Qwen account** (Free, Plus, or Pro) with [OpenCode](https://opencode.ai) — no API key, no password, no extra billing. Sign in once with the same OAuth flow the official Qwen Code CLI uses, and OpenCode runs on your subscription quota.
 
-> **v2 rewrite.** This project started as a v1-era OpenCode plugin by [bad-noodles](https://github.com/bad-noodles/opencode-qwen-auth). OpenCode v2 removed the legacy plugin API that version relied on, and Qwen also replaced the underlying OAuth endpoints it talked to. This fork replaces the broken plugin with a small **local sidecar proxy** that works with OpenCode v2 (and v1) using Qwen's *current* subscription OAuth flow — verified live against Free/Plus accounts (Dec 2026).
+> **v2 rewrite.** This project started as a v1-era OpenCode plugin by [bad-noodles](https://github.com/bad-noodles/opencode-qwen-auth). OpenCode v2 removed the legacy plugin API that version relied on, and Qwen also replaced the underlying OAuth endpoints it talked to. This fork replaces the broken plugin with a small **local sidecar proxy** that works with OpenCode v2 (and v1-style configs) using Qwen's *current* subscription OAuth flow — verified live against a Qwen Plus account (Dec 2026).
 
 ## How it works
 
